@@ -1,0 +1,1 @@
+Bromine provides Selenium tools for Java and offers means to simplify the setup of a Selenium project.
